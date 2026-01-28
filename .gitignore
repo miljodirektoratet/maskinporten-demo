@@ -1,0 +1,16 @@
+# Environment
+.env
+
+# .NET build output
+bin/
+obj/
+
+# IDE metadata
+.vs/
+*.user
+
+# Misc
+*.pdb
+/.idea
+private.pem
+.DS_Store
