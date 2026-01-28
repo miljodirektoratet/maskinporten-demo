@@ -1,6 +1,6 @@
 # Maskinporten systembruker demoklient (.NET)
 
-Dette prosjektet viser en enkel .NET 8-konsollapplikasjon som genererer en klient-påstand (JWT) for systembruker-flyten og henter et tilgangstoken fra Maskinporten. Koden speiler eksemplene fra [TheTechArch/altinn-systemuser](https://github.com/TheTechArch/altinn-systemuser) og dokumentasjonen fra Digdir.
+Dette prosjektet viser en enkel .NET 8-konsollapplikasjon som genererer en klient-påstand (JWT) for systembruker-flyten og henter et tilgangstoken fra Maskinporten. Koden speiler eksemplene fra [TheTechArch/altinn-systemuser](https://github.com/TheTechArch/altinn-systemuser) og dokumentasjonen fra Digdir. Klienten er ment som en generell mal som kan brukes av flere; eksemplene i README tar utgangspunkt i scope for avfallsdeklarering.
 
 ## Forutsetninger
 - .NET 8 SDK installert.
