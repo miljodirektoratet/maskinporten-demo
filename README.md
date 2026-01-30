@@ -18,7 +18,7 @@ Dette prosjektet viser en enkel .NET 8-konsollapplikasjon som genererer en klien
    cp .env.example .env
    ```
    - `MASKINPORTEN_CLIENT_ID`: klient-ID/issuer fra Digdir.
-   - `MASKINPORTEN_SCOPE`: scopet du har registrert (f.eks. `miljodirektoratet:avfallsdeklarering`).
+   - `MASKINPORTEN_SCOPE`: scopet du har registrert (f.eks. `miljodirektoratet:avfallsdeklarering:produsent`).
    - `MASKINPORTEN_AUDIENCE` og `MASKINPORTEN_TOKEN_ENDPOINT`: Maskinporten-URL-er for miljøet du tester mot (prod/QA). Dette er **ikke** URL-en til ditt API; bruk issueren fra Maskinporten (`https://maskinporten.no/` i prod, `https://test.maskinporten.no/` i QA) og tilhørende `/token`-endepunkt.
    - `MASKINPORTEN_SYSTEMUSER_ORGANIZATION`: organisasjonsnummer for systembrukeren (f.eks. `991825827`).
    - `PRIVATE_KEY_PATH`: sti til PEM-filen for klientens nøkkel.
