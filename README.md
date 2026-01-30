@@ -4,7 +4,7 @@ Dette prosjektet viser en enkel .NET 8-konsollapplikasjon som genererer en klien
 
 ## Forutsetninger
 - .NET 8 SDK installert.
-- En systembruker registrert hos Digdir med tildelt scope (f.eks. `miljodirektoratet:avfallsdeklarering`).
+- En systembruker registrert hos Digdir med tildelt scope (f.eks. `miljodirektoratet:avfallsdeklarering:produsent`, `miljodirektoratet:avfallsdeklarering:mottak`).
   - Om man kjører konsollapplikasjonen uten MASKINPORTEN_SYSTEMUSER_ORGANIZATION genereres token uten systembruker.
 - En privatnøkkel (PEM), gjerne passordbeskyttet, som samsvarer med klientkonfigurasjonen i Maskinporten.
 
